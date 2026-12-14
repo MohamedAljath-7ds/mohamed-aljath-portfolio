@@ -4,11 +4,11 @@ export const PROFILE = {
   location: 'India',
   employer: 'Tata Consultancy Services',
   joined: new Date('2025-04-01'),
-  email: 'mohamed.aljath@example.com',
+  email: 'mohamedaljathn@gmail.com',
   github: 'https://github.com/mohamedaljath',
   linkedin: 'https://www.linkedin.com/in/mohamed-aljath',
-  leetcode: 'https://leetcode.com/username/',
-  codechef: 'https://www.codechef.com/users/username',
+  leetcode: 'https://www.linkedin.com/in/mohamed-aljath-24378b250/',
+  codechef: 'https://www.codechef.com/users/mohamedaljath',
 };
 
 export function experienceTime(joined: Date = PROFILE.joined): string {
