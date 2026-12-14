@@ -1,0 +1,151 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [5 0 R 7 0 R] /Count 2 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier >>
+endobj
+4 0 obj
+<< /Length 3118 >>
+stream
+BT /F1 9 Tf 50 780 Td 14 TL
+(# Mohamed Aljath — Resume) Tj T*
+() Tj T*
+(MOHAMED ALJATH) Tj T*
+(Java Developer | Spring Boot | Backend Development) Tj T*
+(India) Tj T*
+() Tj T*
+(================================================================) Tj T*
+(PROFESSIONAL PROFILE) Tj T*
+(================================================================) Tj T*
+(Java Developer with professional experience working on enterprise) Tj T*
+(applications, backend development, production deployments,) Tj T*
+(application security, and technical problem-solving.) Tj T*
+() Tj T*
+(Interested in building scalable backend systems, understanding) Tj T*
+(software architecture, solving complex engineering problems, and) Tj T*
+(developing practical software products.) Tj T*
+() Tj T*
+(Career interests: Backend Engineering, Distributed Systems, System) Tj T*
+(Design, Application Security, AI-powered Applications, Cloud and) Tj T*
+(Infrastructure, Performance Optimization.) Tj T*
+() Tj T*
+(================================================================) Tj T*
+(PROFESSIONAL EXPERIENCE) Tj T*
+(================================================================) Tj T*
+(Tata Consultancy Services \(TCS\) — Java Developer) Tj T*
+(April 2025 - Present | Enterprise Healthcare Applications) Tj T*
+() Tj T*
+(- Migrated JXPath expressions to Spring Expression Language \(SpEL\),) Tj T*
+(  replacing the existing expression evaluation approach with) Tj T*
+(  attention to compatibility and maintainability.) Tj T*
+(- Implemented SQL injection mitigation, moving query paths toward) Tj T*
+(  secure, parameterized query handling.) Tj T*
+(- Contributed to production deployments involving speech) Tj T*
+(  translation functionality, including release activities and) Tj T*
+(  production validation.) Tj T*
+(- Worked on security vulnerability remediation and release-related) Tj T*
+(  activities; collaborated with security teams on application) Tj T*
+(  security requirements.) Tj T*
+(- Participated in production deployment verification and) Tj T*
+(  application-related technical investigations and issue) Tj T*
+(  resolution.) Tj T*
+(- Gained exposure to ActiveMQ-based messaging infrastructure and) Tj T*
+(  adapter-based external communication patterns.) Tj T*
+() Tj T*
+(Technical Environment: Java, Spring Boot, Spring Expression) Tj T*
+(Language \(SpEL\), SQL, REST APIs, ActiveMQ, Git, GitHub Actions,) Tj T*
+(application security, enterprise healthcare applications.) Tj T*
+() Tj T*
+(================================================================) Tj T*
+(PROJECTS) Tj T*
+(================================================================) Tj T*
+(CARGOFLOW — Full-Stack Logistics Management Application) Tj T*
+(Technologies: Java, Spring Boot, Spring Data JPA, PostgreSQL,) Tj T*
+(Angular, JWT Authentication, REST APIs) Tj T*
+() Tj T*
+(- Built a logistics management platform end to end covering) Tj T*
+(  transportation requests, drivers, deliveries, invoices, and) Tj T*
+(  shipment tracking.) Tj T*
+(- Implemented user authentication with JWT-based security,) Tj T*
+(  driver management, and accept/decline/complete delivery) Tj T*
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R >> >> /Contents 4 0 R >>
+endobj
+6 0 obj
+<< /Length 2200 >>
+stream
+BT /F1 9 Tf 50 780 Td 14 TL
+(  workflows.) Tj T*
+(- Designed database relationships, REST API architecture, and) Tj T*
+(  business logic for shipment tracking and invoice management.) Tj T*
+(- Integrated WhatsApp-based rate confirmation workflow and) Tj T*
+(  administrative email notifications.) Tj T*
+() Tj T*
+(TOKENSCOPE — AI Developer Productivity Platform \(In Development\)) Tj T*
+(Planned Technologies: Java, Spring Boot, Angular, Python, AI APIs) Tj T*
+() Tj T*
+(- Designing an AI usage monitoring platform concept to help) Tj T*
+(  developers understand token consumption across LLM models and) Tj T*
+(  providers.) Tj T*
+(- Planned capabilities: token usage monitoring, model-wise) Tj T*
+(  analytics, consumption tracking, usage predictions, model) Tj T*
+(  comparison, and a monitoring dashboard.) Tj T*
+() Tj T*
+(================================================================) Tj T*
+(TECHNICAL SKILLS) Tj T*
+(================================================================) Tj T*
+(Backend Development: Java, Spring Boot, REST APIs, Spring) Tj T*
+(Expression Language, Spring Data JPA) Tj T*
+() Tj T*
+(Database: PostgreSQL, SQL, Database Design) Tj T*
+() Tj T*
+(Frontend: Angular, HTML, CSS, JavaScript) Tj T*
+() Tj T*
+(Tools and Engineering: Git, GitHub, GitHub Actions, ActiveMQ,) Tj T*
+(Application Security) Tj T*
+() Tj T*
+(Computer Science: Data Structures and Algorithms, Object-Oriented) Tj T*
+(Programming, System Design, Software Engineering Fundamentals) Tj T*
+() Tj T*
+(================================================================) Tj T*
+(PROBLEM SOLVING) Tj T*
+(================================================================) Tj T*
+(- LeetCode: regular data structures and algorithms practice.) Tj T*
+(- CodeChef: competitive programming practice and contests.) Tj T*
+(- GitHub: personal projects and continuous contribution.) Tj T*
+() Tj T*
+(================================================================) Tj T*
+(CONTACT) Tj T*
+(================================================================) Tj T*
+(Email: mohamed.aljath@example.com) Tj T*
+(LinkedIn: https://www.linkedin.com/in/mohamed-aljath) Tj T*
+(GitHub: https://github.com/mohamedaljath) Tj T*
+() Tj T*
+ET
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R >> >> /Contents 6 0 R >>
+endobj
+xref
+0 8
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000121 00000 n 
+0000000189 00000 n 
+0000003359 00000 n 
+0000003485 00000 n 
+0000005737 00000 n 
+trailer
+<< /Size 8 /Root 1 0 R >>
+startxref
+5863
+%%EOF
